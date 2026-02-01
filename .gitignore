@@ -1,0 +1,6 @@
+.env
+*.pyc
+__pycache__/
+my_journal.db
+journal_graph.png
+journal_graph.mmd
